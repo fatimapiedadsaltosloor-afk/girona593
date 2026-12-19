@@ -1,0 +1,14 @@
+# robots.txt para GIRONA 593
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://girona593.com/sitemap.xml
+
+# No bloquear recursos estáticos
+Allow: /css/
+Allow: /js/
+Allow: /assets/
+
+# Crawl-delay opcional (segundos entre requests)
+Crawl-delay: 10

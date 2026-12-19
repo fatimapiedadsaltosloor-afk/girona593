@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513"/>
+      <stop offset="50%" style="stop-color:#6B3410"/>
+      <stop offset="100%" style="stop-color:#4A2410"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+    <pattern id="texture" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0h4v4H0z" fill="#FFFFFF" opacity="0.02"/>
+      <path d="M0 0h2v2H0z" fill="#FFFFFF" opacity="0.01"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#texture)"/>
+
+  <!-- Elementos decorativos sutiles -->
+  <circle cx="150" cy="150" r="80" fill="url(#goldGrad)" opacity="0.05"/>
+  <circle cx="1050" cy="480" r="120" fill="url(#goldGrad)" opacity="0.04"/>
+
+  <!-- Contenido principal -->
+  <g transform="translate(600, 315)" text-anchor="middle">
+    <!-- Icono plato -->
+    <g opacity="0.9">
+      <ellipse cy="10" rx="80" ry="25" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+      <ellipse cy="10" rx="72" ry="20" fill="url(#goldGrad)" opacity="0.2"/>
+      <!-- Cuchara y tenedor -->
+      <g stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(-20, -30)">
+        <path d="M0 0 Q10 -15 20 -20 Q30 -25 38 -20 Q45 -15 48 -5 Q50 5 45 15 Q40 25 30 25 Q22 25 15 15 Q8 8 0 0"/>
+        <circle cx="5" cy="-5" r="5" fill="url(#goldGrad)"/>
+      </g>
+      <g stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(20, -30)">
+        <path d="M0 0 Q-10 -15 -20 -20 Q-30 -25 -38 -20 Q-45 -15 -48 -5 Q-50 5 -45 15 Q-40 25 -30 25 Q-22 25 -15 15 Q-8 8 0 0"/>
+        <line x1="-30" y1="-20" x2="-30" y2="-28" stroke-width="4"/>
+        <line x1="-20" y1="-20" x2="-20" y2="-28" stroke-width="4"/>
+        <line x1="-10" y1="-20" x2="-10" y2="-28" stroke-width="4"/>
+      </g>
+    </g>
+
+    <!-- Título principal -->
+    <text x="0" y="100" font-family="Georgia, 'Playfair Display', serif" font-size="56" font-weight="600" fill="white" letter-spacing="1">GIRONA 593</text>
+
+    <!-- Subtítulo -->
+    <text x="0" y="155" font-family="Georgia, serif" font-size="24" fill="url(#goldGrad)" font-style="italic">Cocina de Fusión · Cayambe</text>
+
+    <!-- Rating -->
+    <g transform="translate(0, 200)">
+      <text x="-60" y="0" font-size="32" fill="#FFD700">⭐⭐⭐⭐⭐</text>
+      <text x="60" y="0" font-family="Georgia, serif" font-size="20" fill="rgba(255,255,255,0.9)">4.8 · 105 reseñas</text>
+    </g>
+
+    <!-- Info rápida -->
+    <g transform="translate(0, 250)" font-family="system-ui, sans-serif" font-size="18" fill="rgba(255,255,255,0.85)">
+      <text x="-180" y="0">📍 Carr. Panamericana y Norte, Cayambe</text>
+      <text x="0" y="0">🕐 12:00 PM – 10:00 PM</text>
+      <text x="180" y="0">📞 098 745 5173</text>
+    </g>
+
+    <!-- CTA -->
+    <g transform="translate(0, 310)">
+      <rect x="-140" y="-25" width="280" height="50" rx="25" fill="url(#goldGrad)"/>
+      <text x="0" y="8" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#2D1B0A">Reservar por WhatsApp 💬</text>
+    </g>
+  </g>
+
+  <!-- Marca de agua -->
+  <text x="1150" y="610" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="rgba(255,255,255,0.3)">girona593.com</text>
+</svg>

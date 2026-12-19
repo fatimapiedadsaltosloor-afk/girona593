@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#A0522D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DAA520"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo redondeado -->
+  <rect x="5" y="5" width="90" height="90" rx="20" fill="url(#bg)"/>
+  <!-- Plato -->
+  <ellipse cx="50" cy="65" rx="35" ry="12" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <ellipse cx="50" cy="65" rx="32" ry="10" fill="url(#gold)" opacity="0.3"/>
+  <!-- Cuchara y tenedor cruzados -->
+  <g stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cuchara -->
+    <path d="M30 45 Q35 35 40 30 Q45 25 52 28 Q58 30 60 38 Q62 45 58 52 Q55 58 48 58 Q42 58 38 52 Q34 47 30 45"/>
+    <circle cx="33" cy="40" r="3" fill="url(#gold)"/>
+    <!-- Tenedor -->
+    <path d="M70 45 Q65 35 60 30 Q55 25 48 28 Q42 30 40 38 Q38 45 42 52 Q45 58 52 58 Q58 58 62 52 Q66 47 70 45"/>
+    <path d="M55 30 L55 22" stroke-width="2.5"/>
+    <path d="M65 30 L65 22" stroke-width="2.5"/>
+    <path d="M45 30 L45 22" stroke-width="2.5"/>
+  </g>
+  <!-- "593" pequeño -->
+  <text x="50" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="url(#gold)" opacity="0.8">593</text>
+</svg>
